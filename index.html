@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>POND Landing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Montserrat:wght@600;700;800&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/pond.css">
+</head>
+<body>
+<div class="stage-box" id="box">
+  <div class="stage" id="stage">
+
+    <!-- ① POND launcher: book-shaped game thumbnails -->
+    <section class="scr launcher" id="shelf" aria-label="POND launcher"></section>
+
+    <!-- ② landing: spread + POND menu + game buttons -->
+    <section class="scr landing" id="landing" aria-label="Landing">
+      <div class="spread" id="spread">
+        <div class="page page-l"></div>
+        <div class="page page-r"></div>
+        <div class="page page-full"></div>
+        <div class="gutter"></div>
+        <span class="ribbon ribbon-l" data-icon="ribbon"></span>
+        <span class="ribbon ribbon-r" data-icon="ribbon"></span>
+      </div>
+      <div class="gbtns" id="gbtns"></div>
+      <button class="zoom" id="zoom" aria-label="Zoom" aria-pressed="false"><span data-icon="zoom"></span></button>
+      <button class="tray" aria-label="Pages" tabindex="-1"><span data-icon="up"></span></button>
+
+      <aside class="pond" id="pond" aria-label="Lesson Plan">
+        <div class="pond-body">
+          <div class="pond-head">
+            <div class="pond-title"><span class="cap" data-icon="cap"></span>Lesson Plan<span class="go" data-icon="go"></span></div>
+            <div class="pond-tabs" role="tablist">
+              <button class="pond-tab is-on" role="tab" data-tab="lessons">Lessons</button>
+              <button class="pond-tab" role="tab" data-tab="resources">Resources</button>
+            </div>
+          </div>
+          <div class="pond-unit" id="pondUnit"></div>
+          <div class="pond-class"><small>Select Class</small><span class="num" id="pondClass"></span></div>
+          <div class="pond-list" id="pondList"></div>
+          <div class="pond-fill"></div>
+          <div class="pond-foot">
+            <i class="epoly">e-POLY</i>
+            <i class="mt">MT<br>Review</i>
+            <i class="pad" data-icon="pad"></i>
+          </div>
+        </div>
+        <button class="pond-bump" id="pondBump" aria-label="Hide menu"><span data-icon="bump"></span><span class="chev" data-icon="chev"></span></button>
+      </aside>
+
+      <div class="toast" id="toast" role="status"></div>
+    </section>
+
+    <!-- ③ game -->
+    <div class="game" id="game"></div>
+  </div>
+</div>
+
+<!-- prototype controls, outside the 1280 × 800 design -->
+<button class="chrome" id="back" aria-label="Back to thumbnails"><span data-icon="back"></span>Back</button>
+<button class="chrome" id="close" aria-label="Close game"><span data-icon="x"></span>Close</button>
+<div class="picker" id="picker" role="group" aria-label="Landing image candidates"></div>
+
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

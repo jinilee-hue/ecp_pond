@@ -1,0 +1,161 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&display=block" rel="stylesheet">
+<style>
+  html, body { margin: 0; background: transparent; }
+  .row { display: flex; gap: 20px; padding: 0; }
+  svg { width: 140px; height: 140px; display: block; }
+  .bigrow svg { width: 140px; height: 140px; }
+</style></head>
+<body>
+<div class="row">
+
+<!-- shared defs -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <linearGradient id="ring" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#C39BFF"/><stop offset=".55" stop-color="#9A63F0"/><stop offset="1" stop-color="#7440DC"/>
+    </linearGradient>
+    <linearGradient id="ringEdge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8A55E8"/><stop offset="1" stop-color="#5A2DB8"/>
+    </linearGradient>
+    <radialGradient id="discLav" cx=".5" cy=".38" r=".7">
+      <stop offset="0" stop-color="#FBF8FF"/><stop offset=".7" stop-color="#EEE4FF"/><stop offset="1" stop-color="#DCCBFF"/>
+    </radialGradient>
+    <radialGradient id="discSky" cx=".5" cy=".38" r=".7">
+      <stop offset="0" stop-color="#F5FBFF"/><stop offset=".7" stop-color="#DDF0FF"/><stop offset="1" stop-color="#BFE0FF"/>
+    </radialGradient>
+    <linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity=".75"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="2" stdDeviation="1.6" flood-color="#5A2DB8" flood-opacity=".28"/>
+    </filter>
+    <filter id="innerTop" x="-10%" y="-10%" width="120%" height="120%">
+      <feOffset dy="3"/><feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feComposite in="SourceAlpha" in2="b" operator="out" result="ring"/>
+      <feFlood flood-color="#4B2096" flood-opacity=".32"/><feComposite in2="ring" operator="in"/>
+      <feComposite in2="SourceGraphic" operator="over"/>
+    </filter>
+    <!-- icon gradients -->
+    <linearGradient id="lip" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8C8C"/><stop offset="1" stop-color="#EE4B5C"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFD23F"/><stop offset="1" stop-color="#FF9A1F"/>
+    </linearGradient>
+    <linearGradient id="wFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#CDA8FF"/><stop offset=".45" stop-color="#9F6BFA"/><stop offset="1" stop-color="#7139E2"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE36B"/><stop offset="1" stop-color="#FFB31F"/>
+    </linearGradient>
+    <linearGradient id="starBlue" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9AD8FF"/><stop offset="1" stop-color="#4FA8F5"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFFDF6"/><stop offset="1" stop-color="#FBF0D9"/>
+    </linearGradient>
+    <linearGradient id="pencil" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFE173"/><stop offset=".5" stop-color="#FFC93A"/><stop offset="1" stop-color="#F2A51C"/>
+    </linearGradient>
+    <symbol id="star5" viewBox="-10 -10 20 20">
+      <path d="M0-9.2 2.6-3.3 9-2.8 4.2 1.5 5.6 7.8 0 4.5-5.6 7.8-4.2 1.5-9-2.8-2.6-3.3Z" stroke-linejoin="round"/>
+    </symbol>
+  </defs>
+</svg>
+
+<!-- 1 · Wake the Capybara : lips + sound waves -->
+<svg id="b1" viewBox="0 0 140 140">
+  <circle cx="70" cy="70" r="69" fill="url(#ringEdge)"/>
+  <circle cx="70" cy="69" r="67" fill="url(#ring)"/>
+  <circle cx="70" cy="71" r="59" fill="#6A36CC" opacity=".55"/>
+  <circle cx="70" cy="70" r="58" fill="url(#discLav)" filter="url(#innerTop)"/>
+  <g filter="url(#soft)" transform="translate(-4 0)">
+    <!-- lips -->
+    <path d="M28 72 C33 62 41 55 49 55 C54 55 57 58 60 61 C63 58 66 55 71 55 C79 55 87 62 92 72
+             C86 84 75 91 60 91 C45 91 34 84 28 72Z" fill="url(#lip)"/>
+    <path d="M28 72 C38 74.5 47 75.5 53 74.5 C56.5 74 58.5 73.2 60 73.2 C61.5 73.2 63.5 74 67 74.5 C73 75.5 82 74.5 92 72"
+          fill="none" stroke="#B8243A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M45 60.5 C49 58.5 53 59.5 55.5 62" fill="none" stroke="#FFFFFF" stroke-opacity=".7" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M46 83 C52 86 60 86.5 68 84.5" fill="none" stroke="#FFFFFF" stroke-opacity=".55" stroke-width="3" stroke-linecap="round"/>
+    <!-- sound waves -->
+    <g fill="none" stroke="url(#wave)" stroke-linecap="round">
+      <path d="M98 64 A9 9 0 0 1 98 80" stroke-width="4.6"/>
+      <path d="M103.5 57 A17 17 0 0 1 103.5 87" stroke-width="4.6"/>
+      <path d="M109 50 A25 25 0 0 1 109 94" stroke-width="4.6"/>
+    </g>
+  </g>
+  <path d="M25 37 A63 63 0 0 1 115 37" fill="none" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="3.6" stroke-linecap="round"/>
+</svg>
+
+<!-- 2 · Word Gacha : W on a cloud -->
+<svg id="b2" viewBox="0 0 140 140">
+  <circle cx="70" cy="70" r="69" fill="url(#ringEdge)"/>
+  <circle cx="70" cy="69" r="67" fill="url(#ring)"/>
+  <circle cx="70" cy="71" r="59" fill="#6A36CC" opacity=".55"/>
+  <circle cx="70" cy="70" r="58" fill="url(#discLav)" filter="url(#innerTop)"/>
+  <!-- sparkle rays -->
+  <g stroke="#FFC233" stroke-width="4.2" stroke-linecap="round">
+    <path d="M70 27v8"/><path d="M55 31.5l3.4 6.6"/><path d="M85 31.5l-3.4 6.6"/>
+  </g>
+  <!-- cloud -->
+  <g filter="url(#soft)" fill="#FFFFFF">
+    <circle cx="70" cy="58" r="18"/><circle cx="51" cy="64" r="14"/><circle cx="89" cy="64" r="14"/>
+    <circle cx="39" cy="78" r="12"/><circle cx="101" cy="78" r="12"/>
+    <circle cx="56" cy="86" r="15"/><circle cx="84" cy="86" r="15"/><circle cx="70" cy="89" r="14"/>
+    <rect x="39" y="66" width="62" height="24"/>
+  </g>
+  <!-- W -->
+  <g style="font: 700 64px 'Fredoka', sans-serif" text-anchor="middle">
+    <text x="70" y="98" fill="#5A2DB8" opacity=".35" transform="translate(0 3)">W</text>
+    <text x="70" y="98" fill="url(#wFill)" stroke="#6230CC" stroke-width="2.4" paint-order="stroke" stroke-linejoin="round">W</text>
+  </g>
+  <!-- stars -->
+  <use href="#star5" x="30" y="82" width="20" height="20" fill="url(#star)" stroke="#F29A12" stroke-width=".8"/>
+  <use href="#star5" x="93" y="86" width="16" height="16" fill="url(#starBlue)" stroke="#3A8FE0" stroke-width=".8"/>
+  <path d="M25 37 A63 63 0 0 1 115 37" fill="none" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="3.6" stroke-linecap="round"/>
+</svg>
+
+<!-- 3 · ABC Magic : tracing A on notebook + pencil -->
+<svg id="b3" viewBox="0 0 140 140">
+  <circle cx="70" cy="70" r="69" fill="url(#ringEdge)"/>
+  <circle cx="70" cy="69" r="67" fill="url(#ring)"/>
+  <circle cx="70" cy="71" r="59" fill="#6A36CC" opacity=".55"/>
+  <circle cx="70" cy="70" r="58" fill="url(#discSky)" filter="url(#innerTop)"/>
+  <!-- notebook -->
+  <g transform="rotate(-6 66 72)" filter="url(#soft)">
+    <rect x="38" y="36" width="58" height="72" rx="7" fill="url(#paper)" stroke="#E8D9B8" stroke-width="1.2"/>
+    <g stroke="#BFDDF7" stroke-width="1.6">
+      <path d="M45 54h46"/><path d="M45 70h46"/><path d="M45 86h46"/><path d="M45 100h46"/>
+    </g>
+    <g fill="#B9A3EE" stroke="#7A55D4" stroke-width="1.2">
+      <circle cx="38" cy="46" r="3.4"/><circle cx="38" cy="58" r="3.4"/><circle cx="38" cy="70" r="3.4"/><circle cx="38" cy="82" r="3.4"/><circle cx="38" cy="94" r="3.4"/>
+    </g>
+    <!-- tracing A -->
+    <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M52 99 L68 47 L84 99 M58 81 H78" stroke="#3E8DF5" stroke-width="11"/>
+      <path d="M52 99 L68 47 L84 99 M58 81 H78" stroke="#7FB8FF" stroke-width="7"/>
+      <path d="M52 99 L68 47 L84 99 M58 81 H78" stroke="#FFFFFF" stroke-width="2.4" stroke-dasharray="0.1 5.2"/>
+    </g>
+    <circle cx="64.6" cy="58" r="3.2" fill="#FF5A6E" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="71.4" cy="58" r="3.2" fill="#3CCB7F" stroke="#FFFFFF" stroke-width="1.2"/>
+    <circle cx="58" cy="81" r="3.2" fill="#FF9A1F" stroke="#FFFFFF" stroke-width="1.2"/>
+  </g>
+  <!-- pencil -->
+  <g transform="translate(98 52) rotate(38)" filter="url(#soft)">
+    <rect x="-6" y="-24" width="12" height="9" rx="3.5" fill="#FF8FB1"/>
+    <rect x="-6" y="-16" width="12" height="5" fill="#C9CFDA"/>
+    <rect x="-6" y="-11.5" width="12" height="28" fill="url(#pencil)"/>
+    <path d="M-2 -11.5v28" stroke="#FFFFFF" stroke-opacity=".45" stroke-width="1.6"/>
+    <path d="M-6 16.5 L0 29 L6 16.5Z" fill="#F6D3A4"/>
+    <path d="M-2.3 24.3 L0 29 L2.3 24.3Z" fill="#4A4060"/>
+  </g>
+  <!-- stars -->
+  <use href="#star5" x="26" y="30" width="20" height="20" fill="url(#star)" stroke="#F29A12" stroke-width=".8"/>
+  <use href="#star5" x="94" y="90" width="17" height="17" fill="url(#star)" stroke="#F29A12" stroke-width=".8"/>
+  <path d="M25 37 A63 63 0 0 1 115 37" fill="none" stroke="#FFFFFF" stroke-opacity=".5" stroke-width="3.6" stroke-linecap="round"/>
+</svg>
+
+</div>
+</body></html>

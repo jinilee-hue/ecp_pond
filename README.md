@@ -1,0 +1,38 @@
+# POND Landing (틀)
+
+POND 화면 흐름 프로토타입: ① POND 런처(Zeplin `Pond_Launcher_1_Main_1` 구조, 책 모양 썸네일 3개 + 아래 구분 Phonics · Song Studio · Quest Studio) → ② 랜딩(POND 메뉴 + 오른쪽 위 버튼 3개) → ③ 게임.
+디자인 기준 1280 × 800, 창 크기에 맞춰 축소·확대된다.
+
+## 이미지 넣는 법
+아래 경로에 파일을 넣으면 자리표시가 바로 이미지로 바뀐다(코드 수정 없음). 다른 이름·확장자를 쓰려면 `js/config.js` 경로만 고친다.
+
+| 자리 | 경로 | 크기 |
+|---|---|---|
+| 썸네일 1 · Phonics | `assets/thumb/bookcover-phonics.jpg` | 451 × 582 비율(받은 표지 340 × 454 — 위아래 조금 잘림) |
+| 썸네일 2 · Song Studio | `assets/thumb/bookcover-song-studio.jpg` | 〃 |
+| 썸네일 3 · Quest Studio | `assets/thumb/bookcover-quest-studio.jpg` | 〃 |
+| 랜딩 N 왼쪽 페이지 (1 Phonics · 2 Song Studio · 3 Quest Studio) | `assets/landing/N-left.png` | 640 × 800 (왼쪽 372 × 726 은 POND 메뉴가 덮음) |
+| 랜딩 N 오른쪽 페이지 | `assets/landing/N-right.png` | 640 × 800 |
+| 버튼 (랜딩마다 다른 세트) | `assets/btn/<phonics·song·quest>/speak · gacha · abc.png` | 140 × 140 (화면 70 × 70, 투명 배경) — speak = 카피바라 |
+
+지금 `assets/landing/1-left.png`, `1-right.png` 는 크기 참고용으로 받은 샘플이다.
+버튼 세트(2026-12-15, `phonics-alphabet-journey` 폴더의 `landing-btn*` 시안에서 배경을 따 투명 PNG 로): Phonics = ref(보라 링, 단품 speak·gacha·abc),
+Song Studio = soft3d(크림 원판, 세트 시트의 speak·gacha + 단품 abc-soft3d), Quest Studio = badge(스티커, 세트 시트의 speak·abc + 단품 gacha-badge).
+파스텔 2D(flat) 세트는 쓰지 않음. `assets/btn/1–3.png` 은 처음 목업을 보고 SVG 로 그린 것(`buttons-source.html`) — 랜딩에 세트가 없을 때만 쓰인다.
+
+### 랜딩 후보(한 장짜리 1280 × 800)
+`js/config.js` 의 landings[].spreads 에 후보를 넣으면 두 페이지에 걸쳐 한 장으로 깔리고, 창 위 가운데 썸네일 줄(또는 ← / → 키)로 넘겨 본다.
+고른 번호는 브라우저에 기억된다. spreads 를 지우면 left / right 두 장 방식으로 돌아간다.
+지금 후보 = 2026-12-14 받은 `phonics-alphabet-journey` 폴더: `assets/landing/phonics/` 8장(폴더 맨 위 adventure-map 포함) · `song/` 6장 · `quest/` 7장.
+
+## 동작
+- 썸네일을 누르면 선택(보라 테두리 + PREVIEW/START), START·PREVIEW 또는 선택된 책을 한 번 더 누르면 랜딩 N. 버튼 3개는 같은 게임으로 가고, 모양만 랜딩마다 다르다.
+- 런처 문구(반 이름 등)는 Zeplin 샘플 그대로 — `js/config.js` launcher 에서 바꾼다.
+- 카피바라 = https://jinilee-hue.github.io/Wake-the-Capybara/b.html, 가챠 = https://jinilee-hue.github.io/Word-Gacha/ (프레임 안에서 열림)
+- ABC Magic = 아직 없음 → "Coming soon" 안내.
+- POND 메뉴 오른쪽 탭으로 접기/펴기, 돋보기 = 확대 토글. Back/Close(창 왼쪽 위)·Esc 로 뒤로.
+- 주소: `#/` 썸네일, `#/landing/2` 랜딩 2, `#/landing/2/gacha` 게임.
+
+## 실행
+    python3 -m http.server 5431 --bind 127.0.0.1 --directory .
+    → http://127.0.0.1:5431/
