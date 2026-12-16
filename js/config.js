@@ -83,7 +83,7 @@ window.POND = {
       ['Words to Know', 'Flying Flashcards'],
       ['Word Play 1', 'Spin the Wheel'],
       ['Word Play 2', 'Blow the Bubble'],
-      ['AI Activity', 'Coming soon', 'ai'],   // row title not decided yet — placeholder
+      ['Story Studio', 'Coming soon', 'ai'],
     ],
   },
 };
