@@ -74,7 +74,8 @@ window.POND = {
     { game: 'abc',      img: 'assets/btn/3.png' },
   ],
 
-  // POND menu (Lesson Plan) sample rows — same as the current e-book viewer
+  // POND menu (Lesson Plan) sample rows — same as the current e-book viewer.
+  // [title, activity, button]: button 'ai' = the round "AI" book button (from the user's GI button, GI → AI); default = screen button.
   menu: {
     unit: 'Unit 1 Lesson 1',
     classNo: 1,
@@ -82,6 +83,7 @@ window.POND = {
       ['Words to Know', 'Flying Flashcards'],
       ['Word Play 1', 'Spin the Wheel'],
       ['Word Play 2', 'Blow the Bubble'],
+      ['AI Activity', 'Coming soon', 'ai'],   // row title not decided yet — placeholder
     ],
   },
 };

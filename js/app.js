@@ -12,6 +12,7 @@
     go: '<svg viewBox="0 0 24 24" fill="none" style="stroke:var(--pond-white)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10.4"/><path d="M6.8 12h9.6M12.4 7.6 16.8 12l-4.4 4.4"/></svg>',
     plus: '<svg class="plus" viewBox="0 0 20 20" fill="none" style="stroke:var(--pond-plus)" stroke-width="1.5" stroke-linecap="round"><circle cx="10" cy="10" r="9"/><path d="M10 6.2v7.6M6.2 10h7.6"/></svg>',
     screen: '<svg viewBox="0 0 16 16" fill="none" style="stroke:var(--pond-white)" stroke-width="1.8" stroke-linejoin="round"><rect x="1.8" y="2.6" width="12.4" height="10.8" rx="2"/><path d="M6 10.2h4" stroke-linecap="round"/></svg>',
+    ai: '<svg viewBox="0 0 16 16" fill="none" style="stroke:var(--pond-white)" stroke-width="1.5" stroke-linejoin="round"><rect x="1.2" y="1.6" width="13.6" height="12.8" rx="2"/><path d="M1.2 11.6h13.6"/><text x="8" y="9.3" text-anchor="middle" stroke="none" style="fill:var(--pond-white)" font-family="Nunito, sans-serif" font-style="normal" font-weight="900" font-size="7.4" letter-spacing=".2">AI</text></svg>',
     pad: '<svg viewBox="0 0 24 24" fill="none" style="stroke:var(--pond-white)" stroke-width="1.8" stroke-linejoin="round"><path d="M7.2 6.5h9.6a5.2 5.2 0 0 1 5.1 6.2l-.6 3.1a2.7 2.7 0 0 1-4.6 1.4L14.8 15.4H9.2l-1.9 1.8a2.7 2.7 0 0 1-4.6-1.4l-.6-3.1a5.2 5.2 0 0 1 5.1-6.2z"/><path d="M8.2 9.6v3.4M6.5 11.3h3.4" stroke-linecap="round"/><circle cx="15.6" cy="10" r="1" style="fill:var(--pond-white)" stroke="none"/><circle cx="17.6" cy="12.4" r="1" style="fill:var(--pond-white)" stroke="none"/></svg>',
     bump: '<svg viewBox="0 0 26 84" preserveAspectRatio="none"><path d="M0 0C0 15 26 16 26 42S0 69 0 84Z" style="fill:var(--pond-teal)"/></svg>',
     chev: '<svg viewBox="0 0 24 24" fill="none" style="stroke:var(--pond-white)" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5 8 12l7 7"/></svg>',
@@ -194,8 +195,8 @@
   const M = C.menu;
   $('#pondUnit').textContent = M.unit;
   $('#pondClass').textContent = M.classNo;
-  $('#pondList').innerHTML = '<div class="pond-obj">Objective</div>' + M.objectives.map(([t, s]) =>
-    `<div class="pond-item">${icon('plus')}<b>${esc(t)}</b><span>${esc(s)}</span><i class="screen">${icon('screen')}</i></div>`).join('');
+  $('#pondList').innerHTML = '<div class="pond-obj">Objective</div>' + M.objectives.map(([t, s, btn]) =>
+    `<div class="pond-item">${icon('plus')}<b>${esc(t)}</b><span>${esc(s)}</span><i class="screen${btn ? ' is-' + btn : ''}">${icon(btn || 'screen')}</i></div>`).join('');
   const pond = $('#pond');
   $('#pondBump').addEventListener('click', () => {
     const hidden = pond.classList.toggle('is-hidden');
