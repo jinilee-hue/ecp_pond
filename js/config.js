@@ -40,7 +40,7 @@ window.POND = {
       spreads: ['assets/landing/song/poly-phonics-craft-song-stage-simple.jpg'],   // 1차 피드백 (261221): 2안 심플 무대
     },
     { name: 'Quest Studio', left: 'assets/landing/3-left.png', right: 'assets/landing/3-right.png',
-      spreads: ['assets/landing/quest/sparky-mystery-style-attic.jpg'],   // 1차 피드백 (261221): 1안 다락방 1
+      spreads: ['assets/landing/quest/sparky-woodland-footprint-trail.jpg'],
     },
     { name: 'Story Studio', left: 'assets/landing/4-left.png', right: 'assets/landing/4-right.png',
       spreads: ['assets/landing/story/story-studio.png'],   // 기획서 2 (261221): owl + open book, png 1280 × 800 (+ 640 × 800 left / right)
