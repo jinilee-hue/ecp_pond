@@ -12,8 +12,8 @@ window.POND = {
   // ① book-shaped thumbnails on the POND launcher (image 451 × 582); label = 구분 under the book; each opens one landing
   thumbs: [
     { kind: 'phonics', label: 'Phonics',      img: 'assets/thumb/bookcover-phonics.jpg',      landing: 1 },
-    { kind: 'song',    label: 'Song Studio',  img: 'assets/thumb/bookcover-song-studio.jpg',  landing: 2 },
-    { kind: 'quest',   label: 'Quest Studio', img: 'assets/thumb/bookcover-quest-studio.jpg', landing: 3 },
+    { kind: 'song',    label: 'Song Studio',  img: 'assets/thumb/bookcover-song-studio.png',  landing: 2 },
+    { kind: 'quest',   label: 'Quest Studio', img: 'assets/thumb/bookcover-quest-studio.png', landing: 3 },
     { kind: 'story',   label: 'Story Studio', img: 'assets/thumb/bookcover-story-studio.png', landing: 4 },   // 기획서 2 (261221): png 340 × 454, title version
   ],
   selected: 0,   // thumbnail selected when the launcher opens (purple border + PREVIEW / START)

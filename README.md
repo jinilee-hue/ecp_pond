@@ -9,8 +9,8 @@ POND 화면 흐름 프로토타입: ① POND 런처(Zeplin `Pond_Launcher_1_Main
 | 자리 | 경로 | 크기 |
 |---|---|---|
 | 썸네일 1 · Phonics | `assets/thumb/bookcover-phonics.jpg` | 451 × 582 비율(받은 표지 340 × 454 — 위아래 조금 잘림) |
-| 썸네일 2 · Song Studio | `assets/thumb/bookcover-song-studio.jpg` | 〃 |
-| 썸네일 3 · Quest Studio | `assets/thumb/bookcover-quest-studio.jpg` | 〃 |
+| 썸네일 2 · Song Studio | `assets/thumb/bookcover-song-studio.png` | 〃 |
+| 썸네일 3 · Quest Studio | `assets/thumb/bookcover-quest-studio.png` | 〃 |
 | 썸네일 4 · Story Studio | `assets/thumb/bookcover-story-studio.png` | 〃 (기획서 2: png 340 × 454, 타이틀 있는 것) |
 | 랜딩 4 · Story Studio (한 장) | `assets/landing/story/story-studio.png` | 1280 × 800 png (기획서 2) |
 | 랜딩 N 왼쪽 페이지 (1 Phonics · 2 Song Studio · 3 Quest Studio) | `assets/landing/N-left.png` | 640 × 800 (왼쪽 372 × 726 은 POND 메뉴가 덮음) |
@@ -27,6 +27,10 @@ Song Studio = soft3d(크림 원판, 세트 시트의 speak·gacha + 단품 abc-s
 고른 번호는 브라우저에 기억된다. spreads 를 지우면 left / right 두 장 방식으로 돌아간다.
 후보 = 2026-12-14 받은 `phonics-alphabet-journey` 폴더: `assets/landing/phonics/` 8장(폴더 맨 위 adventure-map 포함) · `song/` 6장 · `quest/` 7장.
 2026-12-21 1차 피드백으로 확정 → Phonics 3안 `sky-islands` · Song Studio 2안 `song-stage-simple` · Quest Studio 1안 `attic` 한 장씩만 남김(후보 줄 안 보임). 나머지 후보 파일은 폴더에 그대로 있다.
+같은 날 피드백 반영: Phonics 썸네일·랜딩은 새 파닉스 캐릭터(파랑·주황·노랑), 배 앞은 Pepper 얼굴 대신 Poly 로고. Song Studio 썸네일은 심플한 핑크 무대에서 가운데 노래·양옆 폼폼, Quest는 낮 배경·돋보기 관찰. 네 권 썸네일 타이틀은 위 여백과 글자 크기를 맞춤. Song은 Song 골드·Studio 핑크, Quest는 Quest 민트·Studio 라벤더로, 맞닿는 글자도 각 단어의 윤곽을 따라 색을 나눔.
+Song Studio 랜딩은 옅은 핑크 커튼과 크림색 바닥의 2D 무대 원본을 사용. LEO·YURI·PEPPER는 원본 포즈와 비율을 유지해 축소하고, 왼쪽 메뉴에 가리지 않는 선에서 왼쪽으로 모아 배치함. 음표 두 개도 축소함.
+Story Studio(기획서 2, 261221): 부엉이 + 펼쳐진 책 + 따뜻한 동화 언덕. 썸네일은 타이틀 있는 `bookcover-story-studio.png`와 없는 `bookcover-story-studio-plain.png`. 랜딩은 왼쪽 POND 메뉴 자리와 책 위 활동 아이콘 자리를 비움. 부엉이는 원본 얼굴과 표정을 유지하고 몸통 실루엣만 살짝 다듬음.
+랜딩에서는 왼쪽 POND 메뉴 오른쪽에 메인 장면을 두고 캐릭터와 주요 소품이 화면 가장자리에서 잘리지 않게 함. Quest 랜딩은 원래 보라 다락방 톤과 Sparky·나무 모습을 유지하고, 둘만 줄인 뒤 손전등 대신 돋보기로 열쇠구멍을 관찰하게 함. Story 부엉이는 오른쪽 날개까지 보이게 안쪽으로 옮김.
 
 ## 동작
 - 썸네일을 누르면 선택(보라 테두리 + PREVIEW/START), START·PREVIEW 또는 선택된 책을 한 번 더 누르면 랜딩 N. 버튼 3개는 모든 랜딩에서 같은 모양·같은 게임.
