@@ -18,7 +18,7 @@ POND 화면 흐름 프로토타입: ① POND 런처(Zeplin `Pond_Launcher_1_Main
 | 버튼 (Phonics 랜딩에만) | `assets/btn/phonics/speak · gacha · abc.png` | 140 × 140 (화면 70 × 70, 투명 배경) — speak = 카피바라 |
 
 지금 `assets/landing/1-left.png`, `1-right.png` 는 크기 참고용으로 받은 샘플이다.
-2026-12-23 버튼 3개를 새 원본(2048 × 2048, 파란 배경의 단품 3장: 입술 · 가챠 · A+연필)으로 교체 — 보라 링 바깥 원을 따라 잘라 투명 140 × 140, 링이 타일을 꽉 채움. 아래 12-15 세트 설명은 이전 버튼 기록.
+2026-12-23 버튼 3개를 새 원본(2048 × 2048, 파란 배경의 단품 3장: 입술 · 가챠 · A+연필)으로 교체 — 보라 링 바깥 원을 따라 잘라 투명 140 × 140. 링 지름 138(사방 1px 여백), A 버튼은 링 밖으로 살짝 나온 연필 지우개 끝을 살림. 아래 12-15 세트 설명은 이전 버튼 기록.
 2026-12-23 Story Studio 썸네일(타이틀 있는 것)·랜딩도 새 원본으로 교체(랜딩 2560 × 1600 → 1280 × 800 + 좌우 640 × 800, 썸네일 1749 × 2336 → 340 × 454). 원본 오른쪽 아래 Gemini ✦ 표시는 지움. 타이틀 없는 `bookcover-story-studio-plain.png` 은 이전 그림 그대로.
 2026-12-23 Quest Studio 썸네일·랜딩도 새 원본으로 교체(랜딩 2560 × 1600 → 1280 × 800 `quest/sparky-woodland-footprint-trail.jpg`, 썸네일 1749 × 2336 → 340 × 454 `bookcover-quest-studio.png`). 원본 오른쪽 아래 Gemini ✦ 표시는 지움.
 버튼 세트(2026-12-15, `phonics-alphabet-journey` 폴더의 `landing-btn*` 시안에서 배경을 따 투명 PNG 로): Phonics = ref(보라 링, 단품 speak·gacha·abc),
