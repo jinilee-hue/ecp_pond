@@ -29,12 +29,14 @@ window.POND = {
   },
 
   // ② landings: 1280 × 800 spread = left page 640 × 800 + right page 640 × 800; the POND menu sits over the left page.
+  // gameButtons: true = the three game buttons (③) show on that landing; only Phonics has them (2026-12-23).
   // buttons = optional per-landing override of the game buttons ({ capybara, gacha, abc } → image); none set since the 1차 피드백.
   // spreads = 1280 × 800 image shown across both pages (one per landing since the 1차 피드백; with 2+ the strip at the top of the window lets you compare);
   // without spreads the left / right page images are used.
   landings: [
     { name: 'Phonics',      left: 'assets/landing/1-left.png', right: 'assets/landing/1-right.png',
       spreads: ['assets/landing/phonics/poly-phonics-alphabet-sky-islands.jpg'],   // 1차 피드백 (261221): 3안 하늘 섬
+      gameButtons: true,
     },
     { name: 'Song Studio',  left: 'assets/landing/2-left.png', right: 'assets/landing/2-right.png',
       spreads: ['assets/landing/song/poly-phonics-craft-song-stage-simple.jpg'],   // 1차 피드백 (261221): 2안 심플 무대
@@ -47,7 +49,7 @@ window.POND = {
     },
   ],
 
-  // ③ the three game buttons, top right (image 140 × 140, shown at 70 × 70) — one set on every landing (1차 피드백: 1안 보라 테두리)
+  // ③ the three game buttons, top right (image 140 × 140, shown at 70 × 70) — 1안 보라 테두리 (1차 피드백); shown only where landings[].gameButtons is true
   buttons: [
     { game: 'capybara', img: 'assets/btn/phonics/speak.png' },
     { game: 'gacha',    img: 'assets/btn/phonics/gacha.png' },

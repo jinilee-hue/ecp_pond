@@ -179,9 +179,11 @@
     });
     gbtns.appendChild(b);
   });
-  // each landing has its own button set (landings[].buttons); falls back to buttons[].img
+  // shown only on landings with gameButtons: true; a landing can override the images (landings[].buttons), else buttons[].img
   function renderButtons(n) {
-    const set = C.landings[n - 1].buttons || {};
+    const L = C.landings[n - 1], set = L.buttons || {};
+    gbtns.hidden = !L.gameButtons;
+    if (gbtns.hidden) return;
     C.buttons.forEach((bt, i) => {
       const g = C.games[bt.game];
       gbtns.children[i].replaceChildren(slot(set[bt.game] || bt.img, `<b>${esc(g.short)}</b><em>140 × 140</em>`));

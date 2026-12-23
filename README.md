@@ -1,6 +1,6 @@
 # POND Landing (틀)
 
-POND 화면 흐름 프로토타입: ① POND 런처(Zeplin `Pond_Launcher_1_Main_1` 구조, 책 모양 썸네일 4개 + 아래 구분 Phonics · Song Studio · Quest Studio · Story Studio) → ② 랜딩(POND 메뉴 + 오른쪽 위 버튼 3개) → ③ 게임.
+POND 화면 흐름 프로토타입: ① POND 런처(Zeplin `Pond_Launcher_1_Main_1` 구조, 책 모양 썸네일 4개 + 아래 구분 Phonics · Song Studio · Quest Studio · Story Studio) → ② 랜딩(POND 메뉴, Phonics 랜딩만 오른쪽 위 버튼 3개) → ③ 게임.
 디자인 기준 1280 × 800, 창 크기에 맞춰 축소·확대된다.
 
 ## 이미지 넣는 법
@@ -15,7 +15,7 @@ POND 화면 흐름 프로토타입: ① POND 런처(Zeplin `Pond_Launcher_1_Main
 | 랜딩 4 · Story Studio (한 장) | `assets/landing/story/story-studio.png` | 1280 × 800 png (기획서 2) |
 | 랜딩 N 왼쪽 페이지 (1 Phonics · 2 Song Studio · 3 Quest Studio) | `assets/landing/N-left.png` | 640 × 800 (왼쪽 372 × 726 은 POND 메뉴가 덮음) |
 | 랜딩 N 오른쪽 페이지 | `assets/landing/N-right.png` | 640 × 800 |
-| 버튼 (모든 랜딩 같은 세트) | `assets/btn/phonics/speak · gacha · abc.png` | 140 × 140 (화면 70 × 70, 투명 배경) — speak = 카피바라 |
+| 버튼 (Phonics 랜딩에만) | `assets/btn/phonics/speak · gacha · abc.png` | 140 × 140 (화면 70 × 70, 투명 배경) — speak = 카피바라 |
 
 지금 `assets/landing/1-left.png`, `1-right.png` 는 크기 참고용으로 받은 샘플이다.
 버튼 세트(2026-12-15, `phonics-alphabet-journey` 폴더의 `landing-btn*` 시안에서 배경을 따 투명 PNG 로): Phonics = ref(보라 링, 단품 speak·gacha·abc),
@@ -33,7 +33,7 @@ Story Studio(기획서 2, 261221): 부엉이 + 펼쳐진 책 + 따뜻한 동화 
 랜딩에서는 왼쪽 POND 메뉴 오른쪽에 메인 장면을 두고 캐릭터와 주요 소품이 화면 가장자리에서 잘리지 않게 한다. Quest 랜딩은 야외에서 Sparky가 돋보기로 왼발과 오른발 자국을 따라가는 장면이며, 발자국 끝에는 기존 다락방 랜딩의 열쇠구멍 나무를 배치했다.
 
 ## 동작
-- 썸네일을 누르면 선택(보라 테두리 + PREVIEW/START), START·PREVIEW 또는 선택된 책을 한 번 더 누르면 랜딩 N. 버튼 3개는 모든 랜딩에서 같은 모양·같은 게임.
+- 썸네일을 누르면 선택(보라 테두리 + PREVIEW/START), START·PREVIEW 또는 선택된 책을 한 번 더 누르면 랜딩 N. 버튼 3개는 Phonics 랜딩에만 나온다(2026-12-23, `config.js` 의 `landings[].gameButtons: true`). Song Studio · Quest Studio · Story Studio 랜딩에는 없다.
 - 런처 문구(반 이름 등)는 Zeplin 샘플 그대로 — `js/config.js` launcher 에서 바꾼다.
 - 카피바라 = https://jinilee-hue.github.io/Wake-the-Capybara/b.html, 가챠 = https://jinilee-hue.github.io/Word-Gacha/ (프레임 안에서 열림)
 - ABC Magic = 아직 없음 → "Coming soon" 안내.

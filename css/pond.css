@@ -109,6 +109,7 @@ button { font: inherit; color: inherit; cursor: pointer; -webkit-tap-highlight-c
 
 .gbtns { position: absolute; top: 13px; right: 85px;   /* centre y 48 = zoom button centre; right end 16px before the zoom button */
    display: flex; gap: 12px; z-index: 4; }
+.gbtns[hidden] { display: none; }   /* landings without game buttons (all but Phonics) */
 .gbtn { position: relative; width: 70px; height: 70px; padding: 0; border: 0; border-radius: 50%; background: none;
   filter: drop-shadow(0 4px 6px var(--btn-shadow)); transition: transform .18s cubic-bezier(.3,.7,.2,1); }
 .gbtn:hover { transform: translateY(-3px); }
