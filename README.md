@@ -20,6 +20,7 @@ POND 화면 흐름 프로토타입: ① POND 런처(Zeplin `Pond_Launcher_1_Main
 지금 `assets/landing/1-left.png`, `1-right.png` 는 크기 참고용으로 받은 샘플이다.
 2026-12-23 버튼 3개를 새 원본(2048 × 2048, 파란 배경의 단품 3장: 입술 · 가챠 · A+연필)으로 교체 — 보라 링 바깥 원을 따라 잘라 투명 140 × 140, 링이 타일을 꽉 채움. 아래 12-15 세트 설명은 이전 버튼 기록.
 2026-12-23 Story Studio 썸네일(타이틀 있는 것)·랜딩도 새 원본으로 교체(랜딩 2560 × 1600 → 1280 × 800 + 좌우 640 × 800, 썸네일 1749 × 2336 → 340 × 454). 원본 오른쪽 아래 Gemini ✦ 표시는 지움. 타이틀 없는 `bookcover-story-studio-plain.png` 은 이전 그림 그대로.
+2026-12-23 Quest Studio 썸네일·랜딩도 새 원본으로 교체(랜딩 2560 × 1600 → 1280 × 800 `quest/sparky-woodland-footprint-trail.jpg`, 썸네일 1749 × 2336 → 340 × 454 `bookcover-quest-studio.png`). 원본 오른쪽 아래 Gemini ✦ 표시는 지움.
 버튼 세트(2026-12-15, `phonics-alphabet-journey` 폴더의 `landing-btn*` 시안에서 배경을 따 투명 PNG 로): Phonics = ref(보라 링, 단품 speak·gacha·abc),
 Song Studio = soft3d(크림 원판, 세트 시트의 speak·gacha + 단품 abc-soft3d), Quest Studio = badge(스티커, 세트 시트의 speak·abc + 단품 gacha-badge).
 파스텔 2D(flat) 세트는 쓰지 않음. 2026-12-21 1차 피드백 → 세 랜딩 모두 Phonics 세트(1안 보라 테두리), 랜딩별 덮어쓰기는 config landings[].buttons. `assets/btn/1–3.png` 은 처음 목업을 보고 SVG 로 그린 것(`buttons-source.html`) — 랜딩에 세트가 없을 때만 쓰인다.
